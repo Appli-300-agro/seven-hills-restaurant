@@ -2,10 +2,10 @@
 // Images sélectionnées pour leur haute qualité et leur pertinence
 
 const CATEGORY_IMAGES = {
-  'Gastronomie Signature': ['https://images.unsplash.com/photo-1504674900247-0877df9cc836','https://images.unsplash.com/photo-1555939594-58d7cb561ad1','https://images.unsplash.com/photo-1604329760661-e71dc83f8f26'],
-  'Entrées Raffinées': ['https://images.unsplash.com/photo-1512621776951-a57141f2eefd','https://images.unsplash.com/photo-1540189549336-e6e99c3679fe','https://images.unsplash.com/photo-1546069901-ba9599a7e63c'],
-  'Cave & Mixologie': ['https://images.unsplash.com/photo-1544145945-f90425340c7e','https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd','https://images.unsplash.com/photo-1497515114629-f71d768fd07c'],
-  'Douceurs Modernes': ['https://images.unsplash.com/photo-1563729784474-d77dbb933a9e','https://images.unsplash.com/photo-1551024601-bec78aea704b','https://images.unsplash.com/photo-1565958011703-44f9829ba187']
+  'Gastronomie Signature': ['https://images.unsplash.com/photo-1559339352-11d035aa65de','https://images.unsplash.com/photo-1544025162-d76694265947','https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b'],
+  'Entrées Raffinées': ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c','https://images.unsplash.com/photo-1512621776951-a57141f2eefd','https://images.unsplash.com/photo-1550461716-dbf266b2a8a7'],
+  'Cave & Mixologie': ['https://images.unsplash.com/photo-1551024709-8f23befc6f87','https://images.unsplash.com/photo-1470337458703-46ad1756a187','https://images.unsplash.com/photo-1510812431401-41d2bd2722f3'],
+  'Douceurs Modernes': ['https://images.unsplash.com/photo-1551024601-bec78aea704b','https://images.unsplash.com/photo-1563729784474-d77dbb933a9e','https://images.unsplash.com/photo-1551024506-0bccd828d307']
 };
 
 const DISH_NAMES = {

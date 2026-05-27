@@ -118,12 +118,12 @@ const Home = () => {
 
   const slides = [
     {
-      title: <>L'Élégance <br /> <span className="text-primary-light italic">Culinaire</span></>,
+      title: <>L'Idéal de <br /> <span className="text-primary-light italic">Raffinement</span></>,
       subtitle: "Nous sommes l’endroit idéal pour les amateurs de cuisine raffinée et de design moderne au Cameroun.",
       cta1: { label: "Découvrir la Carte", link: "/catalogue", icon: true },
       cta2: { label: "À Propos", link: "/a-propos" },
       icon: "🍽️",
-      iconLabel: "Cuisine Raffinée"
+      iconLabel: "Cuisine d'Exception"
     },
     {
       title: <>Design <br /> <span className="text-primary-light italic">Contemporain</span></>,
