@@ -2,17 +2,17 @@
 // Images sélectionnées pour leur haute qualité et leur pertinence
 
 const CATEGORY_IMAGES = {
-  'Plats Signatures': ['https://images.unsplash.com/photo-1504674900247-0877df9cc836','https://images.unsplash.com/photo-1555939594-58d7cb561ad1','https://images.unsplash.com/photo-1604329760661-e71dc83f8f26'],
-  'Entrées': ['https://images.unsplash.com/photo-1512621776951-a57141f2eefd','https://images.unsplash.com/photo-1540189549336-e6e99c3679fe','https://images.unsplash.com/photo-1546069901-ba9599a7e63c'],
-  'Boissons': ['https://images.unsplash.com/photo-1544145945-f90425340c7e','https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd','https://images.unsplash.com/photo-1497515114629-f71d768fd07c'],
-  'Desserts': ['https://images.unsplash.com/photo-1563729784474-d77dbb933a9e','https://images.unsplash.com/photo-1551024601-bec78aea704b','https://images.unsplash.com/photo-1565958011703-44f9829ba187']
+  'Gastronomie Signature': ['https://images.unsplash.com/photo-1504674900247-0877df9cc836','https://images.unsplash.com/photo-1555939594-58d7cb561ad1','https://images.unsplash.com/photo-1604329760661-e71dc83f8f26'],
+  'Entrées Raffinées': ['https://images.unsplash.com/photo-1512621776951-a57141f2eefd','https://images.unsplash.com/photo-1540189549336-e6e99c3679fe','https://images.unsplash.com/photo-1546069901-ba9599a7e63c'],
+  'Cave & Mixologie': ['https://images.unsplash.com/photo-1544145945-f90425340c7e','https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd','https://images.unsplash.com/photo-1497515114629-f71d768fd07c'],
+  'Douceurs Modernes': ['https://images.unsplash.com/photo-1563729784474-d77dbb933a9e','https://images.unsplash.com/photo-1551024601-bec78aea704b','https://images.unsplash.com/photo-1565958011703-44f9829ba187']
 };
 
 const DISH_NAMES = {
-  'Plats Signatures': ['Ndolé Crevettes & Viande', 'Poulet DG Royal', 'Eru & Garri', 'Koki au Piment Douceur', 'Sanga Traditionnel', 'DG de Poisson Braisé'],
-  'Entrées': ['Salade de Fruits de Mer', 'Accras de Morue croustillants', 'Pastels à la viande', 'Nems Exotiques'],
-  'Boissons': ['Jus de Bissap Maison', 'Foléré Gingembre Frais', 'Jus de Baobab Onctueux', 'Punch Exotique'],
-  'Desserts': ['Beignets Haricot Tradition', 'Gateau à la Banane Plantain', 'Mousse de Mangue', 'Tarte Coco']
+  'Gastronomie Signature': ['Filet de Capitaine Braisé', 'Poulet DG Royal', 'Entrecôte de Bœuf Grillée', 'Ndolé de Prestige aux Crevettes', 'Risotto aux Saveurs Locales'],
+  'Entrées Raffinées': ['Salade de Fruits de Mer', 'Carpaccio de Poisson', 'Soupe de Saison', 'Verrines Gourmandes', 'Tapas Chic'],
+  'Cave & Mixologie': ['Cocktail Seven Hills', 'Vin de Réserve', 'Champagne Premium', 'Jus Frais Pressés', 'Liqueurs Sélectionnées'],
+  'Douceurs Modernes': ['Mousse Mangue-Passion', 'Tarte au Chocolat Fondant', 'Salade de Fruits Exotiques', 'Gâteau Design Ana', 'Macarons Artisanaux']
 };
 const sectorKeys = Object.keys(DISH_NAMES);
 
@@ -29,11 +29,11 @@ const generateProducts = () => {
     products.push({
       id: `prod-${i}`,
       name: productName,
-      description: `Découvrez notre ${dishBaseName}, une solution de la catégorie ${sector} proposée par SEVEN HILLS RESTAURANT. Qualité garantie.`,
-      price: 2500 + (Math.floor(Math.random() * 15) * 500),
+      description: `Vivez une expérience culinaire unique avec notre ${dishBaseName}, une création de la catégorie ${sector} chez SEVEN HILLS RESTAURANT.`,
+      price: 3500 + (Math.floor(Math.random() * 20) * 500),
       category: sector,
       imageUrl: `${imageUrl}?auto=format&fit=crop&q=80&w=800`,
-      stock: Math.floor(Math.random() * 50) + 10,
+      stock: Math.floor(Math.random() * 30) + 5,
       featured: i % 8 === 0
     });
   }

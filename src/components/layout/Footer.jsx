@@ -8,9 +8,9 @@ const Footer = () => {
       <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
         {/* Brand */}
         <div>
-          <h3 className="text-white text-lg font-heading font-bold mb-4">SEVEN HILLS RESTAURANT</h3>
+          <h3 className="text-white text-lg font-heading font-bold mb-4">Seven Hills</h3>
           <p className="text-sm leading-relaxed">
-            Votre partenaire de confiance pour l'équipement professionnel et domestique au Cameroun.
+            L'endroit idéal pour les amateurs de cuisine raffinée et de design moderne au Cameroun. Une expérience gastronomique d'exception à Yaoundé et Douala.
           </p>
         </div>
 
@@ -20,7 +20,7 @@ const Footer = () => {
           <ul className="space-y-2 text-sm">
             <li><Link to="/" className="hover:text-white transition-colors">Accueil</Link></li>
             <li><Link to="/a-propos" className="hover:text-white transition-colors">À Propos</Link></li>
-            <li><Link to="/catalogue" className="hover:text-white transition-colors">Catalogue</Link></li>
+            <li><Link to="/catalogue" className="hover:text-white transition-colors">La Carte</Link></li>
             <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
           </ul>
         </div>
@@ -38,8 +38,9 @@ const Footer = () => {
         <div>
           <h4 className="text-white font-medium mb-4">Contact</h4>
           <ul className="space-y-2 text-sm">
-            <li>Douala, Cameroun</li>
-            <li>contact@sevenhillsrestaurant.cm</li>
+            <li>Yaoundé, Elig-Essono</li>
+            <li>Douala, Bonabéri</li>
+            <li>contact@sevenhills.cm</li>
             <li>+237 654 77 72 22</li>
           </ul>
         </div>
@@ -54,7 +55,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="border-t border-slate-700 mt-12 pt-8 text-center text-xs">
-        © {new Date().getFullYear()} SEVEN HILLS RESTAURANT. Tous droits réservés.
+        © {new Date().getFullYear()} Seven Hills Restaurant. Tous droits réservés.
       </div>
     </footer>
   );

@@ -9,9 +9,9 @@ const Contact = () => {
       {/* Header */}
       <section className="bg-primary py-20 text-white text-center">
         <div className="container mx-auto px-4">
-          <h1 className="text-4xl font-heading font-bold mb-4">Contactez-nous</h1>
+          <h1 className="text-4xl font-heading font-bold mb-4">Contactez Seven Hills</h1>
           <p className="text-primary-light max-w-xl mx-auto">
-            Une question technique ? Un besoin urgent ? Notre équipe réagit sous 24h pour vous accompagner.
+            Une réservation ? Une question sur notre carte ? Notre équipe est à votre écoute pour vous offrir le meilleur service.
           </p>
         </div>
       </section>
@@ -27,7 +27,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-bold text-secondary-dark mb-1">Téléphone & WhatsApp</h3>
                 <p className="text-sm text-secondary">+237 654 77 72 22</p>
-                <p className="text-xs text-primary font-medium mt-1">Lundi - Samedi : 8h00 - 18h00</p>
+                <p className="text-xs text-primary font-medium mt-1">Lundi - Dimanche : 11h00 - 23h00</p>
               </div>
             </div>
 
@@ -37,8 +37,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="font-bold text-secondary-dark mb-1">Email</h3>
-                <p className="text-sm text-secondary">contact@sevenhillsrestaurant.cm</p>
-                <p className="text-sm text-secondary">support@sevenhillsrestaurant.cm</p>
+                <p className="text-sm text-secondary">contact@sevenhills.cm</p>
               </div>
             </div>
 
@@ -47,11 +46,11 @@ const Contact = () => {
                 <MapPin className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="font-bold text-secondary-dark mb-1">Adresse</h3>
-                <p className="text-sm text-secondary leading-relaxed">
-                  Douala, Cameroun<br />
-                  Siège Social - Zone Industrielle
-                </p>
+                <h3 className="font-bold text-secondary-dark mb-1">Nos Adresses</h3>
+                <p className="text-xs font-bold text-primary uppercase mt-1">Yaoundé</p>
+                <p className="text-sm text-secondary mb-2">Elig-Essono, Face Station Total</p>
+                <p className="text-xs font-bold text-primary uppercase">Douala</p>
+                <p className="text-sm text-secondary">Bonabéri, Entrée Pilote</p>
               </div>
             </div>
           </div>
